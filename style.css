@@ -1,0 +1,164 @@
+:root {
+    --insta-blue: #0095f6;
+    --insta-blue-hover: #1877f2;
+    --insta-bg: #fafafa;
+    --insta-border: #dbdbdb;
+    --text-primary: #262626;
+    --text-secondary: #8e8e8e;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--insta-bg);
+    color: var(--text-primary);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 350px;
+}
+
+.login-box,
+.signup-box {
+    background: var(--white);
+    border: 1px solid var(--insta-border);
+    padding: 30px 40px;
+    margin-bottom: 10px;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0;
+}
+
+.form-control {
+    background-color: #fafafa;
+    border: 1px solid var(--insta-border);
+    border-radius: 3px;
+    padding: 9px 8px;
+    font-size: 0.75rem;
+    color: var(--text-primary);
+}
+
+.form-control:focus {
+    background-color: #fafafa;
+    border-color: #a8a8a8;
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: var(--text-secondary);
+}
+
+.btn-show-hide {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    display: none;
+}
+
+.btn-primary {
+    background-color: var(--insta-blue);
+    border: none;
+    border-radius: 4px;
+    padding: 7px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--insta-blue-hover);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 15px 0 25px 0;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--insta-border);
+}
+
+.divider span {
+    padding: 0 15px;
+}
+
+.fb-login {
+    text-align: center;
+}
+
+.fb-login a {
+    color: #385185;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.forgot-password-link {
+    text-align: center;
+}
+
+.forgot-password-link a {
+    color: #00376b;
+    text-decoration: none;
+    font-size: 0.75rem;
+}
+
+.signup-box {
+    text-align: center;
+    padding: 20px;
+}
+
+.signup-box p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+.signup-box a {
+    color: var(--insta-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (max-width: 450px) {
+    body {
+        background-color: var(--white);
+        align-items: flex-start;
+        padding-top: 40px;
+    }
+
+    .login-box,
+    .signup-box {
+        border: none;
+    }
+}
